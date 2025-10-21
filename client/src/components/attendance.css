@@ -1,0 +1,174 @@
+/* General Styling */
+.attendancea-container {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    padding: 0;
+    /* Adjusted to properly fit the header */
+}
+
+/* Ensure the background matches home and excoBoard */
+.attendance-background {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #333333;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    box-sizing: border-box;
+    /* Ensures padding does not add extra width */
+}
+
+.attendance-sheet {
+    margin-top: -50px;
+    /* Adjust the negative margin */
+    text-align: center;
+    font-size: 2rem;
+    /* Ensure visibility */
+    font-weight: bold;
+    /* Make it more readable */
+    color: white;
+    /* Ensure it matches the theme */
+}
+
+/* Align page title properly */
+.page-title {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    text-align: left;
+    top: 95px;
+    right: 10%;
+    font-size: 4rem;
+}
+
+/* Adjusting Attendance Sheet table position */
+.attendance-table-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    /* Ensures it does not go edge-to-edge */
+    margin: 0 auto;/
+}
+
+table {
+    width: 100%;
+    max-width: 100%;
+    /* Ensures it stretches but does not overflow */
+    border-collapse: collapse;
+    background-color: #222;
+    color: white;
+}
+
+thead {
+    background-color: #212529;
+    color: white;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #495057;
+}
+
+tr:hover {
+    background-color: #495057;
+}
+
+/* Export Button */
+.export-container {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.export-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.export-button:hover {
+    background-color: #45a049;
+}
+
+/* Edit and Save Buttons */
+button {
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Add Attendance Button */
+.add-attendance-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.add-attendance-button:hover {
+    background-color: #0056b3;
+}
+
+/* Popup Form Styling */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    background-color: #444;
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+}
+
+.popup-actions button {
+    padding: 10px;
+    margin-top: 10px;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    th,
+    td {
+        padding: 8px;
+    }
+
+    .tp-logo {
+        height: 60px;
+    }
+}

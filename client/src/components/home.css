@@ -1,0 +1,250 @@
+/* Welcome Section */
+.welcome-container {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    text-align: left;
+    top: 70px;
+    right: 10%;
+    font-size: 1.2rem;
+}
+
+.user-info-container {
+    position: absolute;
+    top: 220px;
+    right: 18.6%;
+    text-align: left;
+}
+
+.logout-button {
+    position: absolute;
+    left: 120%;
+    bottom: 15%;
+    padding: 10px 20px;
+    background-color: #FF4D4D;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 332px;
+}
+
+/* Container for the Login button */
+.loginh-container {
+    position: fixed;
+    /* Fixes it to the viewport */
+    top: 20%;
+    /* 20px from the top */
+    right: 25.6%;
+    /* 20px from the right */
+    width: 500;
+    /* Adjust width based on your needs */
+    height: 500;
+    /* Adjust height based on your needs */
+}
+
+/* Styling for the Login button */
+.loginh-button {
+    position: absolute;
+    width: 240px;
+    height: 50px;
+    background-color: #567C8D;
+    /* Example background color */
+    color: white;
+    /* Text color */
+    padding: 15px 30px;
+    /* Adjust padding to make the button bigger */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    /* Adjust font size */
+}
+
+/* Container for the Register button */
+.register-container {
+    position: fixed;
+    /* Fixes it to the viewport */
+    top: 20%;
+    /* 20px from the top */
+    right: 260px;
+    /* 20px from the right */
+    width: auto;
+    /* Adjust width based on your needs */
+    height: auto;
+    /* Adjust height based on your needs */
+}
+
+/* Styling for the Register button */
+.register-button {
+    position: absolute;
+    width: 240px;
+    height: 50px;
+    background-color: #567C8D;
+    /* Example background color */
+    color: white;
+    /* Text color */
+    padding: 15px 30px;
+    /* Adjust padding to make the button bigger */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    /* Adjust font size */
+}
+
+/* Container for the Attendance button */
+.attendance-container {
+    position: absolute;
+    /* Fixes it to the viewport */
+    bottom: 70px;
+    /* 20px from the bottom */
+    right: 20%;
+    /* 20px from the right */
+    width: auto;
+    /* Adjust width based on your needs */
+    height: auto;
+    /* Adjust height based on your needs */
+}
+
+/* Styling for the Attendance button */
+.attendance-button {
+    position: absolute;
+    width: 380px;
+    background-color: #567C8D;
+    /* Example background color */
+    color: white;
+    /* Text color */
+    padding: 15px 30px;
+    /* Adjust padding to make the button bigger */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    /* Adjust font size */
+}
+
+/* Container for the Members button */
+.members-container {
+    position: fixed;
+    /* Fixes it to the viewport */
+    bottom: 208px;
+    /* 20px from the bottom */
+    right: 20%;
+    /* 20px from the right */
+    width: auto;
+    /* Adjust width based on your needs */
+    height: auto;
+    /* Adjust height based on your needs */
+}
+
+/* Styling for the Members button */
+.members-button {
+    position: absolute;
+    width: 380px;
+    background-color: #567C8D;
+    /* Example background color */
+    color: white;
+    /* Text color */
+    padding: 15px 30px;
+    /* Adjust padding to make the button bigger */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    /* Adjust font size */
+}
+
+/* Container for the JudoShop button */
+.judoShoph-container {
+    position: fixed;
+    /* Fixes it to the viewport */
+    bottom: 140px;
+    /* 20px from the bottom */
+    right: 20%;
+    /* 20px from the right */
+    width: 600;
+    /* Adjust width based on your needs */
+    height: 600;
+    /* Adjust height based on your needs */
+}
+
+/* Styling for the JudoShop button */
+.judoShoph-button {
+    position: absolute;
+    width: 380px;
+    background-color: #567C8D;
+    /* Example background color */
+    color: white;
+    /* Text color */
+    padding: 15px 30px;
+    /* Adjust padding to make the button bigger */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    /* Adjust font size */
+}
+
+/* Container for the Exco Board button */
+.excoBoardh-container {
+    position: fixed;
+    bottom: 335px;
+    /* Adjust to align with other buttons */
+    right: 20%;
+    width: auto;
+    height: auto;
+}
+
+/* Styling for the Exco Board button */
+.excoBoard-button {
+    position: absolute;
+    width: 380px;
+    background-color: #567C8D;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.events-container {
+    position: absolute;
+    left: 50px;
+    /* Moves the box to the left */
+    top: 40%;
+    /* Adjust based on spacing needs */
+    width: 30%;
+    /* Makes it take only 40% of the screen width */
+    height: 55%;
+    background-image: url('/images/eventBG/UchiMataNBG.png');
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: multiply;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+}
+
+.button-group-container {
+    position: absolute;
+    bottom: 10%;
+    /* Adjust this to move all buttons up/down */
+    right: 410px;
+    /* Keep buttons aligned */
+    display: flex;
+    flex-direction: column;
+    /* Stack buttons vertically */
+    gap: 80px;
+    /* Add spacing between buttons */
+}
+
+/* Remove absolute positioning */
+.attendance-container,
+.members-container,
+.judoShoph-container {
+    position: static;
+}
