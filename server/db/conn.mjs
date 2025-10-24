@@ -1,6 +1,6 @@
 import { MongoClient } from "mongodb";
 
-const client = new MongoClient("mongodb://localhost:27017");
+const client = new MongoClient("mongodb+srv://FWEBAtlas:Atlas7891@cluster0.9dtggtn.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0");
 
 let conn;
 try {

@@ -11,7 +11,7 @@ import excoBoardRoutes from "./routes/excoBoardRoutes.mjs";
 const PORT = process.env.PORT || 5050;
 const app = express();
 
-const whitelist = ['http://localhost:5050', 'http://localhost:5173', 'http://127.0.0.1:5500', 'http://127.0.0.1:5000']
+const whitelist = ['http://localhost:5050', 'http://localhost:5173', 'http://127.0.0.1:5500', 'http://127.0.0.1:5000', 'http://localhost', 'http://web'];
 
 const corsOptions = {
     origin: function (origin, callback) {
@@ -37,7 +37,10 @@ app.use("/auth", authRoutes);
 app.use("/excoBoard", excoBoardRoutes);
 
 app.get("/", async (req, res) => {
-    res.send("<h1>Hello World</h1>").status(200)
+    res.send(`
+    <h2>Backend is running 🚀</h2>
+    <p>Go to <a href="http://localhost:5173">the frontend</a> to access the web app.</p>
+  `).status(200)
 });
 
 // start the Express server
